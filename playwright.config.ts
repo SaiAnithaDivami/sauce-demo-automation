@@ -27,6 +27,12 @@ export default defineConfig({
     // Base URL so tests can navigate with page.goto('/').
     baseURL: 'https://www.saucedemo.com',
 
+    // Optional slow-motion: set SLOWMO=1000 (ms) to add a delay between each
+    // action so a headed run is easy to follow. Defaults to 0 (full speed).
+    launchOptions: {
+      slowMo: process.env.SLOWMO ? Number(process.env.SLOWMO) : 0,
+    },
+
     // Failure artifacts — all three attach to the HTML report on failure:
     //   screenshot: a PNG captured at the moment of failure
     //   video:      the full recording is kept only for failed tests
