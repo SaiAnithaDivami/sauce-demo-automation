@@ -1,0 +1,7 @@
+# Dependencies and build/test artifacts
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+.DS_Store
